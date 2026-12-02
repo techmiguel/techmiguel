@@ -13,7 +13,7 @@ so another engineer can pick it up.
   <sub>EFR32MG26 · BGT60TR13C · KiCad · FreeCAD · TinyML</sub>
 - **[kicad-verify](https://github.com/techmiguel/kicad-verify)** · Verification gate for KiCad projects: ERC/DRC, schematic–PCB parity, circuit checks and Gerber/BOM/CPL consistency, each requirement traced to its source. Tested on ten real boards.  
   <sub>Python · KiCad 10 · CI</sub>
-- **[LoadPilot](https://github.com/techmiguel/LoadPilot)** · Load manager for hybrid solar inverters: reads the inverter over read-only Modbus, estimates battery SOC and switches Wi-Fi relays by rules to ride through grid outages. Piloted at home and now sold to a client: a Bluesun SPI-10K-UP installation that manages freezer loads.  
+- **[LoadPilot](https://github.com/techmiguel/LoadPilot)** · Load manager for hybrid solar inverters: reads the inverter over read-only Modbus, estimates battery SOC and switches Wi-Fi relays by rules to ride through grid outages. Piloted at home and now sold to a client: a Bluesun SPI-10K-UP installation that keeps four freezers running through outages.  
   <sub>ESP8266/ESP32 · C++ · Modbus RTU · host unit tests</sub>
 - **[NEO](https://github.com/techmiguel/neo-robot)** · Open-source ESP32-S3 voice assistant: 15 KB int8 wake-word model on the chip, Whisper, local LLM and streaming TTS, with every latency figure measured on the board.  
   <sub>ESP32-S3 · TFLite Micro · ESP-NN · Python</sub>
@@ -28,8 +28,8 @@ with MQTT (undergraduate thesis, published 2022) · [XPort alarm](https://github
 
 ### What I work with
 
-- **Firmware:** C and C++ on ESP32, ESP8266 and 8051 microcontrollers; FreeRTOS, PlatformIO, Arduino
-- **Connectivity:** Wi-Fi, ESP-NOW, MQTT, Modbus RTU, Ethernet, Telegram bots, OTA updates
+- **Firmware:** C and C++ on ESP32, ESP8266, EFR32 and 8051 microcontrollers; FreeRTOS, PlatformIO, Arduino
+- **Connectivity:** Wi-Fi, ESP-NOW, Matter over Thread, MQTT, Modbus RTU, Ethernet, Telegram bots, OTA updates
 - **Hardware:** KiCad schematics and multi-layer boards for JLCPCB assembly, mains and battery-powered designs, FreeCAD enclosures
 - **On-device AI:** TinyML training, int8 quantization and deployment with TensorFlow Lite Micro and ESP-NN
 - **Engineering practice:** unit tests on the host, CI on every change, architecture decision records, measured results
