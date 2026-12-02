@@ -9,14 +9,18 @@ so another engineer can pick it up.
 
 ### Featured projects
 
-| Project | What it is | Stack |
-|---|---|---|
-| [**Stillpoint**](https://github.com/techmiguel/stillpoint) | Privacy-first 60 GHz radar ceiling sensor: counts people, tracks posture and reports falls without a camera. 4-layer Ø60 mm board, Matter over Thread, int8 CNN on the device, C firmware checked frame by frame against a Python reference. | EFR32MG26 · BGT60TR13C · KiCad · FreeCAD · TinyML |
-| [**kicad-verify**](https://github.com/techmiguel/kicad-verify) | Verification gate for KiCad projects: ERC/DRC, schematic–PCB parity, circuit checks and Gerber/BOM/CPL consistency, each requirement traced to its source. Tested on ten real boards. | Python · KiCad 10 · CI |
-| [**LoadPilot**](https://github.com/techmiguel/LoadPilot) | Load manager for hybrid solar inverters: reads the inverter over read-only Modbus, estimates battery SOC and switches Wi-Fi relays by rules to ride through grid outages. Piloted on a real installation. | ESP8266/ESP32 · C++ · Modbus RTU · host unit tests |
-| [**NEO**](https://github.com/techmiguel/neo-robot) | Open-source ESP32-S3 voice assistant: 15 KB int8 wake-word model on the chip, Whisper, local LLM and streaming TTS, with every latency figure measured on the board. | ESP32-S3 · TFLite Micro · ESP-NN · Python |
-| [**SmartRele**](https://github.com/techmiguel/smartRele) | Open-hardware Wi-Fi relay module for 110–120 VAC and 10 A loads, ready for fully assembled manufacturing at JLCPCB with zero DRC/ERC errors. | ESP-12F · KiCad · mains design |
-| [**Gesture recognition**](https://github.com/techmiguel/gesture-recognition) | End-to-end embedded AI: IMU data capture, training and on-device inference, 98.5 % accuracy on held-out data. | ESP32-S3 · MPU6050 · TFLite Micro |
+- **[Stillpoint](https://github.com/techmiguel/stillpoint)** · Privacy-first 60 GHz radar ceiling sensor: counts people, tracks posture and reports falls without a camera. 4-layer Ø60 mm board, Matter over Thread, int8 CNN on the device, C firmware checked frame by frame against a Python reference.  
+  <sub>EFR32MG26 · BGT60TR13C · KiCad · FreeCAD · TinyML</sub>
+- **[kicad-verify](https://github.com/techmiguel/kicad-verify)** · Verification gate for KiCad projects: ERC/DRC, schematic–PCB parity, circuit checks and Gerber/BOM/CPL consistency, each requirement traced to its source. Tested on ten real boards.  
+  <sub>Python · KiCad 10 · CI</sub>
+- **[LoadPilot](https://github.com/techmiguel/LoadPilot)** · Load manager for hybrid solar inverters: reads the inverter over read-only Modbus, estimates battery SOC and switches Wi-Fi relays by rules to ride through grid outages. Piloted on a real installation.  
+  <sub>ESP8266/ESP32 · C++ · Modbus RTU · host unit tests</sub>
+- **[NEO](https://github.com/techmiguel/neo-robot)** · Open-source ESP32-S3 voice assistant: 15 KB int8 wake-word model on the chip, Whisper, local LLM and streaming TTS, with every latency figure measured on the board.  
+  <sub>ESP32-S3 · TFLite Micro · ESP-NN · Python</sub>
+- **[SmartRele](https://github.com/techmiguel/smartRele)** · Open-hardware Wi-Fi relay module for 110–120 VAC and 10 A loads, ready for fully assembled manufacturing at JLCPCB with zero DRC/ERC errors.  
+  <sub>ESP-12F · KiCad · mains design</sub>
+- **[Gesture recognition](https://github.com/techmiguel/gesture-recognition)** · End-to-end embedded AI: IMU data capture, training and on-device inference, 98.5 % accuracy on held-out data.  
+  <sub>ESP32-S3 · MPU6050 · TFLite Micro</sub>
 
 Earlier work: [SIAC](https://github.com/techmiguel/siac-environmental-monitoring-system), environmental monitoring
 with MQTT (undergraduate thesis, published 2022) · [XPort alarm](https://github.com/techmiguel/xport-alarm-system),
