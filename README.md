@@ -2,19 +2,33 @@
 
 **Embedded systems engineer: firmware, electronics and on-device AI.**
 
-Automation Engineer (CUJAE). I take connected devices from idea to a working, documented product:
-C/C++ firmware, KiCad boards ready for assembled manufacturing, enclosures, and TinyML models that run
-on the microcontroller. Every project here is measured on real hardware, tested in CI and documented
-so another engineer can pick it up.
+I take connected devices from idea to a working, documented product: C/C++ firmware, KiCad boards ready for
+assembled manufacturing, enclosures, and TinyML models that run on the microcontroller. Every project below is
+measured on real hardware, tested in CI and documented so another engineer can pick it up.
+
+> **Open to full-time roles** as an embedded firmware, hardware or IoT engineer in Spain: Seville and Andalusia
+> preferred, remote welcome. Spanish citizen (EU work authorization, no sponsorship needed); available in
+> Seville or remotely from February–March 2027.
+> Contact: [LinkedIn](https://www.linkedin.com/in/techmigue).
+
+### What I bring
+
+- **Products that ship.** LoadPilot runs on a home solar installation and has been sold to a client.
+- **Hardware through to manufacturing.** Multi-layer boards with BGA radar and mains-voltage designs, delivered
+  with Gerber, BOM and CPL for fully assembled production.
+- **Machine learning on the microcontroller.** Wake-word, gesture and radar models trained, quantized and
+  deployed with TensorFlow Lite Micro, with accuracy and latency measured on the device.
+- **Verification as a habit.** Host unit tests, CI on every change, decision records, and a KiCad verification
+  tool I built to catch board errors before fabrication.
 
 ### Featured projects
 
 - **[Stillpoint](https://github.com/techmiguel/stillpoint)** · Privacy-first 60 GHz radar ceiling sensor: counts people, tracks posture and reports falls without a camera. 4-layer Ø60 mm board, Matter over Thread, int8 CNN on the device, C firmware checked frame by frame against a Python reference.  
   <sub>EFR32MG26 · BGT60TR13C · KiCad · FreeCAD · TinyML</sub>
-- **[kicad-verify](https://github.com/techmiguel/kicad-verify)** · Verification gate for KiCad projects: ERC/DRC, schematic–PCB parity, circuit checks and Gerber/BOM/CPL consistency, each requirement traced to its source. Tested on ten real boards.  
-  <sub>Python · KiCad 10 · CI</sub>
-- **[LoadPilot](https://github.com/techmiguel/LoadPilot)** · Load manager for hybrid solar inverters: reads the inverter over read-only Modbus, estimates battery SOC and switches Wi-Fi relays by rules to ride through grid outages. Piloted at home and now sold to a client: a Bluesun SPI-10K-UP installation that keeps four freezers running through outages.  
-  <sub>ESP8266/ESP32 · C++ · Modbus RTU · host unit tests</sub>
+- **[LoadPilot](https://github.com/techmiguel/LoadPilot)** · Load manager for hybrid solar inverters: reads the inverter over read-only Modbus, estimates battery SOC without a BMS and switches relays by rules to ride through grid outages. Piloted at home; sold to a client for a Bluesun SPI-10K-UP installation with four freezers.  
+  <sub>ESP8266/ESP32 · C++ · Modbus RTU · ESP-NOW · host unit tests</sub>
+- **[kicad-verify](https://github.com/techmiguel/kicad-verify)** · Verification gate for KiCad projects, built to be driven by AI agents as well as from the CLI and CI: ERC/DRC, schematic–PCB parity, circuit checks and Gerber/BOM/CPL consistency, each requirement traced to its source, with an independent reviewer whose evidence is re-checked by code. Tested on ten real boards.  
+  <sub>Python · KiCad 10 · GitHub Actions · Claude Code skills and hooks</sub>
 - **[NEO](https://github.com/techmiguel/neo-robot)** · Open-source ESP32-S3 voice assistant: 15 KB int8 wake-word model on the chip, Whisper, local LLM and streaming TTS, with every latency figure measured on the board.  
   <sub>ESP32-S3 · TFLite Micro · ESP-NN · Python</sub>
 - **[SmartRele](https://github.com/techmiguel/smartRele)** · Open-hardware Wi-Fi relay module for 110–120 VAC and 10 A loads, ready for fully assembled manufacturing at JLCPCB with zero DRC/ERC errors.  
@@ -24,15 +38,15 @@ so another engineer can pick it up.
 
 Earlier work: [SIAC](https://github.com/techmiguel/siac-environmental-monitoring-system), environmental monitoring
 with MQTT (undergraduate thesis, published 2022) · [XPort alarm](https://github.com/techmiguel/xport-alarm-system),
-8-zone alarm on a C8051F320 with Ethernet.
+8-zone alarm on a C8051F320 with Ethernet, commissioned by CETA S.A. through CUJAE's Microelectronics Center (CIME).
 
-### What I work with
+### Skills
 
 - **Firmware:** C and C++ on ESP32, ESP8266, EFR32 and 8051 microcontrollers; FreeRTOS, PlatformIO, Arduino
 - **Connectivity:** Wi-Fi, ESP-NOW, Matter over Thread, MQTT, Modbus RTU, Ethernet, Telegram bots, OTA updates
 - **Hardware:** KiCad schematics and multi-layer boards for JLCPCB assembly, mains and battery-powered designs, FreeCAD enclosures
 - **On-device AI:** TinyML training, int8 quantization and deployment with TensorFlow Lite Micro and ESP-NN
-- **Engineering practice:** unit tests on the host, CI on every change, architecture decision records, measured results
+- **Engineering practice:** unit tests on the host, CI on every change, architecture decision records, AI-assisted development with verification gates
 
 <p>
   <img src="https://cdn.simpleicons.org/c/A8B9CC" height="28" alt="C" title="C">&nbsp;
@@ -49,4 +63,9 @@ with MQTT (undergraduate thesis, published 2022) · [XPort alarm](https://github
   <img src="https://cdn.simpleicons.org/git/F05032" height="28" alt="Git" title="Git">
 </p>
 
-Languages: Spanish (native) · English (professional working proficiency).
+### Background
+
+- **Automation Engineer**, Universidad Tecnológica de La Habana (CUJAE), 2022. Thesis published in *Revista Cubana de Transformación Digital*.
+- **University lecturer** (teaching rank: Instructor), CUJAE, 2022–2026: Analog Electronics and Electric Circuits I and II for
+  Telecommunications and Electronics, Automation, and Biomedical Engineering students.
+- **Languages:** Spanish (native), English (B2).
