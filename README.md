@@ -1,115 +1,48 @@
-<h1 align="left">Hello</h1>
+## Miguel Angel González Muñoz
 
-###
+**Embedded systems engineer: firmware, electronics and on-device AI.**
 
-<p align="left">I'm Miguel Angel, an Automation Engineer (CUJAE, Havana). I help teams take connected devices from idea to working product: firmware, electronics, enclosure and on-device AI.</p>
+Automation Engineer (CUJAE). I take connected devices from idea to a working, documented product:
+C/C++ firmware, KiCad boards ready for assembled manufacturing, enclosures, and TinyML models that run
+on the microcontroller. Every project here is measured on real hardware, tested in CI and documented
+so another engineer can pick it up.
 
-###
+### Featured projects
 
-<h2 align="left">How I can help</h2>
+| Project | What it is | Stack |
+|---|---|---|
+| [**Stillpoint**](https://github.com/techmiguel/stillpoint) | Privacy-first 60 GHz radar ceiling sensor: counts people, tracks posture and reports falls without a camera. 4-layer Ø60 mm board, Matter over Thread, int8 CNN on the device, C firmware checked frame by frame against a Python reference. | EFR32MG26 · BGT60TR13C · KiCad · FreeCAD · TinyML |
+| [**kicad-verify**](https://github.com/techmiguel/kicad-verify) | Verification gate for KiCad projects: ERC/DRC, schematic–PCB parity, circuit checks and Gerber/BOM/CPL consistency, each requirement traced to its source. Tested on ten real boards. | Python · KiCad 10 · CI |
+| [**LoadPilot**](https://github.com/techmiguel/LoadPilot) | Load manager for hybrid solar inverters: reads the inverter over read-only Modbus, estimates battery SOC and switches Wi-Fi relays by rules to ride through grid outages. Piloted on a real installation. | ESP8266/ESP32 · C++ · Modbus RTU · host unit tests |
+| [**NEO**](https://github.com/techmiguel/neo-robot) | Open-source ESP32-S3 voice assistant: 15 KB int8 wake-word model on the chip, Whisper, local LLM and streaming TTS, with every latency figure measured on the board. | ESP32-S3 · TFLite Micro · ESP-NN · Python |
+| [**SmartRele**](https://github.com/techmiguel/smartRele) | Open-hardware Wi-Fi relay module for 110–120 VAC and 10 A loads, ready for fully assembled manufacturing at JLCPCB with zero DRC/ERC errors. | ESP-12F · KiCad · mains design |
+| [**Gesture recognition**](https://github.com/techmiguel/gesture-recognition) | End-to-end embedded AI: IMU data capture, training and on-device inference, 98.5 % accuracy on held-out data. | ESP32-S3 · MPU6050 · TFLite Micro |
 
-###
+Earlier work: [SIAC](https://github.com/techmiguel/siac-environmental-monitoring-system), environmental monitoring
+with MQTT (undergraduate thesis, published 2022) · [XPort alarm](https://github.com/techmiguel/xport-alarm-system),
+8-zone alarm on a C8051F320 with Ethernet.
 
-<ul>
-  <li><b>Firmware</b> in C/C++ for ESP32, ESP8266 and 8051-family microcontrollers, with Wi-Fi, Ethernet and MQTT connectivity and integration with Home Assistant and ESPHome.</li>
-  <li><b>On-device AI</b>: TinyML models trained, optimized and deployed on microcontrollers, so your product responds with low latency and low power, without depending on the cloud.</li>
-  <li><b>Battery-powered devices</b>: lithium-ion cells with safe charging and protection, and firmware designed around the power budget to extend runtime.</li>
-  <li><b>Hardware design</b> in KiCad, from schematic to boards ready for manufacturing and full assembly, and <b>3D enclosure design</b> in FreeCAD.</li>
-  <li><b>Complete deliverables</b>: every project measured, tested and documented in English, so your team can maintain it and build on it.</li>
-</ul>
+### What I work with
 
-###
+- **Firmware:** C and C++ on ESP32, ESP8266, nRF52, EFR32 and 8051 microcontrollers; FreeRTOS, Zephyr, PlatformIO
+- **Connectivity:** Wi-Fi, ESP-NOW, BLE, Thread/Matter, MQTT, Modbus RTU, Ethernet, OTA updates
+- **Hardware:** KiCad schematics and multi-layer boards for JLCPCB assembly, mains and battery-powered designs, FreeCAD enclosures
+- **On-device AI:** TinyML training, int8 quantization and deployment with TensorFlow Lite Micro and CMSIS-DSP
+- **Engineering practice:** unit tests on the host, CI on every change, architecture decision records, measured results
 
-<h2 align="left">Featured projects</h2>
+<p>
+  <img src="https://cdn.simpleicons.org/c/A8B9CC" height="28" alt="C" title="C">&nbsp;
+  <img src="https://cdn.simpleicons.org/cplusplus/00599C" height="28" alt="C++" title="C++">&nbsp;
+  <img src="https://cdn.simpleicons.org/python/3776AB" height="28" alt="Python" title="Python">&nbsp;
+  <img src="https://cdn.simpleicons.org/espressif/E7352C" height="28" alt="Espressif" title="Espressif">&nbsp;
+  <img src="https://cdn.simpleicons.org/platformio/F5822A" height="28" alt="PlatformIO" title="PlatformIO">&nbsp;
+  <img src="https://cdn.simpleicons.org/kicad/314CB0" height="28" alt="KiCad" title="KiCad">&nbsp;
+  <img src="https://cdn.simpleicons.org/freecad/729FCF" height="28" alt="FreeCAD" title="FreeCAD">&nbsp;
+  <img src="https://cdn.simpleicons.org/tensorflow/FF6F00" height="28" alt="TensorFlow" title="TensorFlow">&nbsp;
+  <img src="https://cdn.simpleicons.org/mqtt/660066" height="28" alt="MQTT" title="MQTT">&nbsp;
+  <img src="https://cdn.simpleicons.org/homeassistant/18BCF2" height="28" alt="Home Assistant" title="Home Assistant">&nbsp;
+  <img src="https://cdn.simpleicons.org/linux/FCC624" height="28" alt="Linux" title="Linux">&nbsp;
+  <img src="https://cdn.simpleicons.org/git/F05032" height="28" alt="Git" title="Git">
+</p>
 
-###
-
-<ul>
-  <li><a href="https://github.com/techmiguel/neo-robot"><b>NEO</b></a>: voice assistant built on an ESP32-S3. A 15 KB int8 TensorFlow Lite Micro model detects the wake word on the device, and a Python server handles speech recognition, intent detection and speech synthesis.</li>
-  <li><a href="https://github.com/techmiguel/smartRele"><b>SmartRele</b></a>: open-hardware Wi-Fi relay module for 110–120 VAC and loads up to 10 A, based on the ESP-12F. Designed in KiCad with zero DRC/ERC errors and ready for fully assembled manufacturing.</li>
-</ul>
-
-###
-
-<h2 align="left">Languages & Technologies</h2>
-
-###
-
-<h3 align="center">Languages</h3>
-
-###
-
-<div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="40" alt="c logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="40" alt="cplusplus logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-plain.svg" height="40" alt="bash logo"  />
-</div>
-
-###
-
-<h3 align="center">Microcontrollers & platforms</h3>
-
-###
-
-<div align="center">
-  <img src="https://cdn.simpleicons.org/espressif/E7352C" height="40" alt="espressif logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/arduino/arduino-original.svg" height="40" alt="arduino logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/raspberrypi/raspberrypi-original.svg" height="40" alt="raspberrypi logo"  />
-</div>
-
-###
-
-<h3 align="center">Embedded AI & IoT</h3>
-
-###
-
-<div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" height="40" alt="tensorflow logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/mqtt/660066" height="40" alt="mqtt logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/homeassistant/18BCF2" height="40" alt="homeassistant logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/esphome/9E9E9E" height="40" alt="esphome logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/huggingface/FFD21E" height="40" alt="huggingface logo"  />
-</div>
-
-###
-
-<h3 align="center">Hardware, 3D design & tools</h3>
-
-###
-
-<div align="center">
-  <img src="https://cdn.simpleicons.org/kicad/314CB0" height="40" alt="kicad logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/freecad/729FCF" height="40" alt="freecad logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/platformio/F5822A" height="40" alt="platformio logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="git logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="40" alt="docker logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="40" alt="linux logo"  />
-</div>
-
-###
-
-<h2 align="left">GitHub stats</h2>
-
-###
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=techmiguel&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=monokai&locale=en&hide_border=false&order=1" height="150" alt="stats graph"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=techmiguel&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=monokai&hide_border=false&order=2" height="150" alt="languages graph"  />
-</div>
-
-###
+Languages: Spanish (native) · English (professional working proficiency).
