@@ -6,10 +6,10 @@ I take connected devices from idea to a working, documented product: C/C++ firmw
 assembled manufacturing, enclosures, and TinyML models that run on the microcontroller. Every project below is
 measured on real hardware, tested in CI and documented so another engineer can pick it up.
 
-> **Open to full-time roles** as an embedded firmware, hardware or IoT engineer in Spain: Seville and Andalusia
-> preferred, remote welcome. Spanish citizen (EU work authorization, no sponsorship needed); available in
-> Seville or remotely from February–March 2027.
-> Contact: [LinkedIn](https://www.linkedin.com/in/techmigue).
+**Open to full-time roles** as an embedded firmware, hardware or IoT engineer in Spain: Seville and Andalusia
+preferred, remote welcome. Spanish citizen (EU work authorization, no sponsorship needed); available in
+Seville or remotely from February–March 2027.
+Contact: [LinkedIn](https://www.linkedin.com/in/techmigue).
 
 ### What I bring
 
