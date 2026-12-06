@@ -9,7 +9,7 @@ measured on real hardware, tested in CI and documented so another engineer can p
 **Open to full-time roles** as an embedded firmware, hardware or IoT engineer in Spain: Seville and Andalusia
 preferred, remote welcome. Spanish citizen (EU work authorization, no sponsorship needed); available in
 Seville or remotely from February–March 2027.
-Contact: [LinkedIn](https://www.linkedin.com/in/techmigue).
+Contact: [LinkedIn](https://www.linkedin.com/in/techmigue) [Mail] (mailto:techmigue@gmail.com).
 
 ### What I bring
 
