@@ -27,7 +27,7 @@ Contact: [LinkedIn](https://www.linkedin.com/in/techmigue).
   <sub>EFR32MG26 · BGT60TR13C · KiCad · FreeCAD · TinyML</sub>
 - **[LoadPilot](https://github.com/techmiguel/LoadPilot)** · Load manager for hybrid solar inverters: reads the inverter over read-only Modbus, estimates battery SOC without a BMS and switches relays by rules to ride through grid outages. Piloted at home; sold to a client for a Bluesun SPI-10K-UP installation with four freezers.  
   <sub>ESP8266/ESP32 · C++ · Modbus RTU · ESP-NOW · host unit tests</sub>
-- **[kicad-verify](https://github.com/techmiguel/kicad-verify)** · Verification gate for KiCad projects, built to be driven by AI agents as well as from the CLI and CI: ERC/DRC, schematic–PCB parity, circuit checks and Gerber/BOM/CPL consistency, each requirement traced to its source, with an independent reviewer whose evidence is re-checked by code. Tested on ten real boards.  
+- **[kicad-verify](https://github.com/techmiguel/kicad-verify)** · Verification gate for KiCad projects, built to be driven by AI agents as well as from the CLI and CI: ERC/DRC, schematic–PCB parity, circuit checks and Gerber/BOM/CPL consistency, each requirement traced to its source, with an independent reviewer whose evidence is re-checked by code.  
   <sub>Python · KiCad 10 · GitHub Actions · Claude Code skills and hooks</sub>
 - **[NEO](https://github.com/techmiguel/neo-robot)** · Open-source ESP32-S3 voice assistant: 16 KB int8 wake-word model on the chip, Whisper, local LLM and streaming TTS, with every latency figure measured on the board.  
   <sub>ESP32-S3 · TFLite Micro · ESP-NN · Python</sub>
@@ -69,4 +69,4 @@ with MQTT (undergraduate thesis, 2022) · [XPort alarm](https://github.com/techm
 - **University lecturer**, CUJAE, 2020–2026: Instructor (2025–2026) and trainee lecturer (2022–2025) in Analog Electronics and
   Electric Circuits I and II for Telecommunications and Electronics, Automation, and Biomedical Engineering students; student
   teaching assistant (2020–2022) in Programming, Electric Circuits, Analog Electronics and Physics III.
-- **Languages:** Spanish (native), English (B2).
+- **Languages:** Spanish (native), English (professional working proficiency).
