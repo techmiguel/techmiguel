@@ -3,12 +3,12 @@
 **Embedded systems engineer: firmware, electronics and on-device AI.**
 
 I take connected devices from idea to a working, documented product: C/C++ firmware, KiCad boards ready for
-assembled manufacturing, enclosures, and TinyML models that run on the microcontroller. Every project below is
-measured on real hardware, tested in CI and documented so another engineer can pick it up.
+assembled manufacturing, enclosures, and TinyML models that run on the microcontroller. Every number below is
+linked to its data in the repository, and what is still an estimate is labelled as one.
 
 **Open to full-time roles** as an embedded firmware, hardware or IoT engineer in Spain: Seville and Andalusia
 preferred, remote welcome. Spanish citizen (EU work authorization, no sponsorship needed); available in
-Seville or remotely from February–March 2027.
+Seville or remotely from March 2027.
 Contact: [LinkedIn](https://www.linkedin.com/in/techmigue).
 
 ### What I bring
@@ -17,7 +17,7 @@ Contact: [LinkedIn](https://www.linkedin.com/in/techmigue).
 - **Hardware through to manufacturing.** Multi-layer boards with BGA radar and mains-voltage designs, delivered
   with Gerber, BOM and CPL for fully assembled production.
 - **Machine learning on the microcontroller.** Wake-word, gesture and radar models trained, quantized and
-  deployed with TensorFlow Lite Micro, with accuracy and latency measured on the device.
+  deployed with TensorFlow Lite Micro; the wake word's latency and power are measured on the board.
 - **Verification as a habit.** Host unit tests, CI on every change, decision records, and a KiCad verification
   tool I built to catch board errors before fabrication.
 
@@ -29,15 +29,15 @@ Contact: [LinkedIn](https://www.linkedin.com/in/techmigue).
   <sub>ESP8266/ESP32 · C++ · Modbus RTU · ESP-NOW · host unit tests</sub>
 - **[kicad-verify](https://github.com/techmiguel/kicad-verify)** · Verification gate for KiCad projects, built to be driven by AI agents as well as from the CLI and CI: ERC/DRC, schematic–PCB parity, circuit checks and Gerber/BOM/CPL consistency, each requirement traced to its source, with an independent reviewer whose evidence is re-checked by code. Tested on ten real boards.  
   <sub>Python · KiCad 10 · GitHub Actions · Claude Code skills and hooks</sub>
-- **[NEO](https://github.com/techmiguel/neo-robot)** · Open-source ESP32-S3 voice assistant: 15 KB int8 wake-word model on the chip, Whisper, local LLM and streaming TTS, with every latency figure measured on the board.  
+- **[NEO](https://github.com/techmiguel/neo-robot)** · Open-source ESP32-S3 voice assistant: 16 KB int8 wake-word model on the chip, Whisper, local LLM and streaming TTS, with every latency figure measured on the board.  
   <sub>ESP32-S3 · TFLite Micro · ESP-NN · Python</sub>
 - **[SmartRele](https://github.com/techmiguel/smartRele)** · Open-hardware Wi-Fi relay module for 110–120 VAC and 10 A loads, ready for fully assembled manufacturing at JLCPCB with zero DRC/ERC errors.  
   <sub>ESP-12F · KiCad · mains design</sub>
-- **[Gesture recognition](https://github.com/techmiguel/gesture-recognition)** · End-to-end embedded AI: IMU data capture, training and on-device inference, 98.5 % accuracy on held-out data.  
+- **[Gesture recognition](https://github.com/techmiguel/gesture-recognition)** · End-to-end embedded AI: IMU data capture, training and on-device inference, 98.5 % accuracy on held-out data with the sensor in one fixed mount.  
   <sub>ESP32-S3 · MPU6050 · TFLite Micro</sub>
 
 Earlier work: [SIAC](https://github.com/techmiguel/siac-environmental-monitoring-system), environmental monitoring
-with MQTT (undergraduate thesis, published 2022) · [XPort alarm](https://github.com/techmiguel/xport-alarm-system),
+with MQTT (undergraduate thesis, 2022) · [XPort alarm](https://github.com/techmiguel/xport-alarm-system),
 8-zone alarm on a C8051F320 with Ethernet, commissioned by CETA S.A. through CUJAE's Microelectronics Center (CIME).
 
 ### Skills
@@ -66,6 +66,7 @@ with MQTT (undergraduate thesis, published 2022) · [XPort alarm](https://github
 ### Background
 
 - **Automation Engineer**, Universidad Tecnológica de La Habana (CUJAE), 2022. Thesis published in *Revista Cubana de Transformación Digital*.
-- **University lecturer** (teaching rank: Instructor), CUJAE, 2022–2026: Analog Electronics and Electric Circuits I and II for
-  Telecommunications and Electronics, Automation, and Biomedical Engineering students.
+- **University lecturer**, CUJAE, 2020–2026: Instructor (2025–2026) and trainee lecturer (2022–2025) in Analog Electronics and
+  Electric Circuits I and II for Telecommunications and Electronics, Automation, and Biomedical Engineering students; student
+  teaching assistant (2020–2022) in Programming, Electric Circuits, Analog Electronics and Physics III.
 - **Languages:** Spanish (native), English (B2).
