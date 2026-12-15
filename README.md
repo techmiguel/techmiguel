@@ -14,8 +14,8 @@ Contact: [LinkedIn](https://www.linkedin.com/in/techmigue).
 ### What I bring
 
 - **Products that ship.** LoadPilot runs on a home solar installation and has been sold to a client.
-- **Hardware through to manufacturing.** Multi-layer boards with BGA radar and mains-voltage designs, delivered
-  with Gerber, BOM and CPL for fully assembled production.
+- **Hardware through to manufacturing.** A mains relay fabricated fully assembled at JLCPCB, and a 4-layer BGA radar
+  board designed with Gerber, BOM and CPL ready for assembly (not yet fabricated).
 - **Machine learning on the microcontroller.** Wake-word, gesture and radar models trained, quantized and
   deployed with TensorFlow Lite Micro; the wake word's latency and power are measured on the board.
 - **Verification as a habit.** Host unit tests, CI on every change, decision records, and a KiCad verification
