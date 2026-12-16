@@ -23,18 +23,20 @@ Contact: [LinkedIn](https://www.linkedin.com/in/techmigue).
 
 ### Featured projects
 
-- **[Stillpoint](https://github.com/techmiguel/stillpoint)** · Privacy-first 60 GHz radar ceiling sensor: counts people, tracks posture and reports falls without a camera. 4-layer Ø60 mm board, Matter over Thread, int8 CNN on the device, C firmware checked frame by frame against a Python reference.  
-  <sub>EFR32MG26 · BGT60TR13C · KiCad · FreeCAD · TinyML</sub>
 - **[LoadPilot](https://github.com/techmiguel/LoadPilot)** · Load manager for hybrid solar inverters: reads the inverter over read-only Modbus, estimates battery SOC without a BMS and switches relays by rules to ride through grid outages. Piloted at home; sold to a client for a Bluesun SPI-10K-UP installation with four freezers.  
   <sub>ESP8266/ESP32 · C++ · Modbus RTU · ESP-NOW · host unit tests</sub>
 - **[kicad-verify](https://github.com/techmiguel/kicad-verify)** · Verification gate for KiCad projects, built to be driven by AI agents as well as from the CLI and CI: ERC/DRC, schematic–PCB parity, circuit checks and Gerber/BOM/CPL consistency, each requirement traced to its source, with an independent reviewer whose evidence is re-checked by code.  
   <sub>Python · KiCad 10 · GitHub Actions · Claude Code skills and hooks</sub>
 - **[NEO](https://github.com/techmiguel/neo-robot)** · Open-source ESP32-S3 voice assistant: 16 KB int8 wake-word model on the chip, Whisper, local LLM and streaming TTS, with every latency figure measured on the board.  
   <sub>ESP32-S3 · TFLite Micro · ESP-NN · Python</sub>
+- **[Stillpoint](https://github.com/techmiguel/stillpoint)** · Privacy-first 60 GHz radar ceiling sensor, in development, designed to count people, track posture and report falls without a camera. 4-layer Ø60 mm board, Matter over Thread, int8 CNN on the device, C firmware checked frame by frame against a Python reference.  
+  <sub>EFR32MG26 · BGT60TR13C · KiCad · FreeCAD · TinyML</sub>
 - **[SmartRele](https://github.com/techmiguel/smartRele)** · Open-hardware Wi-Fi relay module for 110–120 VAC and 10 A loads, ready for fully assembled manufacturing at JLCPCB with zero DRC/ERC errors.  
   <sub>ESP-12F · KiCad · mains design</sub>
 - **[Gesture recognition](https://github.com/techmiguel/gesture-recognition)** · End-to-end embedded AI: IMU data capture, training and on-device inference, 98.5 % accuracy on held-out data with the sensor in one fixed mount.  
   <sub>ESP32-S3 · MPU6050 · TFLite Micro</sub>
+- **[barnowl](https://github.com/techmiguel/barnowl)** · Battery-powered environmental station in bare-metal Rust (`no_std`) on a classic ESP32: four alerts decided on the chip, a CRC-protected flash journal, and 58 host tests in CI.  
+  <sub>Rust · esp-hal · Embassy · ESP32</sub>
 
 Earlier work: [SIAC](https://github.com/techmiguel/siac-environmental-monitoring-system), environmental monitoring
 with MQTT (undergraduate thesis, 2022) · [XPort alarm](https://github.com/techmiguel/xport-alarm-system),
