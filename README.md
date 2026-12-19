@@ -44,7 +44,7 @@ with MQTT (undergraduate thesis, 2022) · [XPort alarm](https://github.com/techm
 
 ### Skills
 
-- **Firmware:** C and C++ on ESP32, ESP8266, EFR32 and 8051 microcontrollers; FreeRTOS, PlatformIO, Arduino
+- **Firmware:** C and C++ on ESP32, ESP8266, EFR32 and 8051 microcontrollers; bare-metal Rust (`no_std`, esp-hal, Embassy) on ESP32; FreeRTOS, PlatformIO, Arduino
 - **Connectivity:** Wi-Fi, ESP-NOW, Matter over Thread, MQTT, Modbus RTU, Ethernet, Telegram bots, OTA updates
 - **Hardware:** KiCad schematics and multi-layer boards for JLCPCB assembly, mains and battery-powered designs, FreeCAD enclosures
 - **On-device AI:** TinyML training, int8 quantization and deployment with TensorFlow Lite Micro and ESP-NN
@@ -53,6 +53,7 @@ with MQTT (undergraduate thesis, 2022) · [XPort alarm](https://github.com/techm
 <p>
   <img src="https://cdn.simpleicons.org/c/A8B9CC" height="28" alt="C" title="C">&nbsp;
   <img src="https://cdn.simpleicons.org/cplusplus/00599C" height="28" alt="C++" title="C++">&nbsp;
+  <img src="https://cdn.simpleicons.org/rust/CE422B" height="28" alt="Rust" title="Rust">&nbsp;
   <img src="https://cdn.simpleicons.org/python/3776AB" height="28" alt="Python" title="Python">&nbsp;
   <img src="https://cdn.simpleicons.org/espressif/E7352C" height="28" alt="Espressif" title="Espressif">&nbsp;
   <img src="https://cdn.simpleicons.org/platformio/F5822A" height="28" alt="PlatformIO" title="PlatformIO">&nbsp;
