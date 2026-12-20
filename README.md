@@ -23,10 +23,10 @@ Contact: [LinkedIn](https://www.linkedin.com/in/techmigue).
 
 ### Featured projects
 
-- **[LoadPilot](https://github.com/techmiguel/LoadPilot)** · Load manager for hybrid solar inverters: reads the inverter over read-only Modbus, estimates battery SOC without a BMS and switches relays by rules to ride through grid outages. Piloted at home; sold to a client for a Bluesun SPI-10K-UP installation with four freezers.  
+- **[LoadPilot](https://github.com/techmiguel/LoadPilot)** · Load manager for hybrid solar inverters: reads the inverter over read-only Modbus, estimates battery SOC without a BMS and switches relays by rules to ride through grid outages. Piloted at home; sold to a client for a Bluesun SPI-10K-UP installation with four freezers. [Release v0.4.3](https://github.com/techmiguel/LoadPilot/releases/tag/v0.4.3) ships the firmware binary; the LP-H1 board is designed in KiCad 10, ready to manufacture and checked with kicad-verify.  
   <sub>ESP8266/ESP32 · C++ · Modbus RTU · ESP-NOW · host unit tests</sub>
-- **[kicad-verify](https://github.com/techmiguel/kicad-verify)** · Verification gate for KiCad projects, built to be driven by AI agents as well as from the CLI and CI: ERC/DRC, schematic–PCB parity, circuit checks and Gerber/BOM/CPL consistency, each requirement traced to its source, with an independent reviewer whose evidence is re-checked by code.  
-  <sub>Python · KiCad 10 · GitHub Actions · Claude Code skills and hooks</sub>
+- **[kicad-verify](https://github.com/techmiguel/kicad-verify)** · Verification gate for KiCad projects, built to be driven by AI agents as well as from the CLI and CI: ERC/DRC, schematic–PCB parity, circuit checks and Gerber/BOM/CPL consistency, each requirement traced to its source, with an independent reviewer whose evidence is re-checked by code. On [PyPI](https://pypi.org/project/kicad-verify/): `pip install kicad-verify`.  
+  <sub>Python · KiCad 10 · GitHub Actions · PyPI · AI-agent skills and hooks</sub>
 - **[NEO](https://github.com/techmiguel/neo-robot)** · Open-source ESP32-S3 voice assistant: 16 KB int8 wake-word model on the chip, Whisper, local LLM and streaming TTS, with every latency figure measured on the board.  
   <sub>ESP32-S3 · TFLite Micro · ESP-NN · Python</sub>
 - **[Stillpoint](https://github.com/techmiguel/stillpoint)** · Privacy-first 60 GHz radar ceiling sensor, in development, designed to count people, track posture and report falls without a camera. 4-layer Ø60 mm board, Matter over Thread, int8 CNN on the device, C firmware checked frame by frame against a Python reference.  
