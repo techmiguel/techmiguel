@@ -33,7 +33,7 @@ Contact: [LinkedIn](https://www.linkedin.com/in/techmigue).
   <sub>EFR32MG26 · BGT60TR13C · KiCad · FreeCAD · TinyML</sub>
 - **[SmartRele](https://github.com/techmiguel/smartRele)** · Open-hardware Wi-Fi relay module for 110–120 VAC and 10 A loads, ready for fully assembled manufacturing at JLCPCB with zero DRC/ERC errors.  
   <sub>ESP-12F · KiCad · mains design</sub>
-- **[Gesture recognition](https://github.com/techmiguel/gesture-recognition)** · End-to-end embedded AI: IMU data capture, training and on-device inference, 98.5 % accuracy on held-out data with the sensor in one fixed mount.  
+- **[Gesture recognition](https://github.com/techmiguel/gesture-recognition)** · End-to-end embedded AI: IMU data capture, training and on-device inference, 98.0 % ± 0.4 % accuracy on a time-block test split with no shared samples, with the sensor in one fixed mount.  
   <sub>ESP32-S3 · MPU6050 · TFLite Micro</sub>
 - **[barnowl](https://github.com/techmiguel/barnowl)** · Battery-powered environmental station in bare-metal Rust (`no_std`) on a classic ESP32: four alerts decided on the chip, a CRC-protected flash journal, and 58 host tests in CI.  
   <sub>Rust · esp-hal · Embassy · ESP32</sub>
